@@ -1,0 +1,30 @@
+server:
+  port: 8080
+  mode: debug  # debug, release, test
+
+database:
+  host: localhost
+  port: 3306
+  user: trans
+  password: admin1234
+  dbname: trans
+  maxIdleConns: 10
+  maxOpenConns: 100
+
+redis:
+  host: localhost
+  port: 6379
+  password: ""
+  db: 0
+  poolSize: 10
+
+libretranslate:
+  baseURL: https://api.mymemory.translated.net
+
+jwt:
+  secret: your-secret-key-change-in-production
+  expireHours: 168  # 7 days
+
+ratelimit:
+  anonymous: 20  # requests per minute
+  authenticated: 200  # requests per minute
